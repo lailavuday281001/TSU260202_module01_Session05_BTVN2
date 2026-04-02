@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+    list-style: none
+}
+li {
+    background-color:#C1C1C1;
+    margin-bottom: 5px;
+    padding: 5px;
+    color: #F7F6F2;
+}
+
+.Item1:hover {
+    background-color: #666666;
+}
+
+.Item2:hover {
+    background-color: #666666;
+}
+
+.Item3:hover {
+    background-color: #666666;
+}
+
+.Item4:hover {
+    background-color: #666666;
+}
